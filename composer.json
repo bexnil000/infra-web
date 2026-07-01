@@ -1,0 +1,9 @@
+{
+  "name": "nexcore/infra-web",
+  "description": "Aplicacion web NEXCORE con autenticacion y verificacion de correo.",
+  "type": "project",
+  "require": {
+    "php": ">=8.2",
+    "phpmailer/phpmailer": "^6.9"
+  }
+}
